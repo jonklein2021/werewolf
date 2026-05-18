@@ -141,7 +141,7 @@ Kill all evildoers and all who oppose the Town.
 
 ---
 
-### Cook
+### Chef
 
 Abilities:
 Cook a meal for a player at night.
