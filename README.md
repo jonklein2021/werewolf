@@ -2,7 +2,7 @@
 
 ## Town
 
-Mayor
+### Mayor
 
 Abilities:
 Accrue votes by abstaining from votes during the day.
@@ -17,7 +17,7 @@ Kill all evildoers and all who oppose the Town.
 
 ---
 
-Sheriff
+### Sheriff
 
 Abilities:
 Decide whether to kill a player at night.
@@ -30,7 +30,7 @@ Kill all evildoers and all who oppose the Town.
 
 ---
 
-Deputy
+### Deputy
 
 Abilities:
 Investigate a player at night for suspicious activity.
@@ -44,7 +44,7 @@ Kill all evildoers and all who oppose the Town.
 
 ---
 
-Detective
+### Detective
 
 Abilities:
 Investigate a player at night to get a clue about their role.
@@ -57,7 +57,7 @@ Kill all evildoers and all who oppose the Town.
 
 ---
 
-Medic
+### Medic
 
 Abilities:
 Visit a player at night to heal them. If they are attacked they will be saved.
@@ -71,7 +71,7 @@ Kill all evildoers and all who oppose the Town.
 
 ---
 
-Scout
+### Scout
 
 Abilities:
 Visit a player at night to witness who visits them.
@@ -81,9 +81,10 @@ If the player you visit is killed, the player who killed them will be aware that
 
 Goal:
 Kill all evildoers and all who oppose the Town.
+
 ---
 
-Veteran
+### Veteran
 
 Abilities:
 Decide whether you will be alert at night.
@@ -98,7 +99,7 @@ Kill all evildoers and all who oppose the Town.
 
 ---
 
-Deflector
+### Deflector
 
 Abilities:
 Decide whether you will deflect at night.
@@ -112,7 +113,7 @@ Kill all evildoers and all who oppose the Town.
 
 ---
 
-Swapper
+### Swapper
 
 Abilities:
 Swap two players at night.
@@ -125,7 +126,7 @@ Kill all evildoers and all who oppose the Town.
 
 ---
 
-Vampire Hunter
+### Vampire Hunter
 
 Abilities:
 Visit a player with garlic at night.
@@ -137,8 +138,10 @@ Convert into a Chef when no vampire remains.
 
 Goal:
 Kill all evildoers and all who oppose the Town.
+
 ---
-Cook
+
+### Cook
 
 Abilities:
 Cook a meal for a player at night.
@@ -152,10 +155,9 @@ Kill all evildoers and all who oppose the Town.
 
 ---
 
-
 ## Cult
 
-Cult Leader
+### Cult Leader
 
 Abilities:
 Decide between initiating a player and killing a player each night.
@@ -170,7 +172,7 @@ Indoctrinate or kill all who do not follow the Cult.
 
 ---
 
-Acolyte
+### Acolyte
 
 Abilities:
 Kill a player each night.
@@ -184,7 +186,7 @@ Indoctrinate or kill all who do not follow the Cult.
 
 ---
 
-Initiate
+### Initiate
 
 Abilities:
 Learn the ways of the Cult.
@@ -197,7 +199,7 @@ Indoctrinate or kill all who do not follow the Cult.
 
 ---
 
-Manipulator
+### Manipulator
 
 Abilities:
 Manipulate two players at night to act on each other.
@@ -212,7 +214,7 @@ Indoctrinate or kill all who do not follow the Cult.
 
 ---
 
-Fall Guy
+### Fall Guy
 
 Abilities:
 Attempt to take the place of a fellow Cult member at night.
@@ -227,7 +229,7 @@ Indoctrinate or kill all who do not follow the Cult.
 
 ## Neutral (Killing)
 
-Werewolf
+### Werewolf
 
 Abilities:
 On full moons, fully transform into a werewolf.
@@ -242,7 +244,7 @@ Maul everyone in your way.
 
 ---
 
-Vampire
+### Vampire
 
 Abilities:
 Kill or convert players into vampires.
@@ -258,7 +260,7 @@ Convert or kill everyone who would oppose you.
 
 ---
 
-Serial Killer
+### Serial Killer
 
 Abilities:
 Kill one player at night.
@@ -271,7 +273,7 @@ Kill everyone.
 
 ---
 
-Arsonist
+### Arsonist
 
 Abilities:
 Douse one player each night or ignite all doused.
@@ -287,7 +289,7 @@ Live to see the world burn.
 
 ---
 
-Angel (WIP)
+### Angel (WIP)
 
 Abilities:
 Purify all who would kill.
@@ -303,7 +305,7 @@ Purify all killers including yourself.
 
 ## Neutral (Evil)
 
-Executioner
+### Executioner
 
 Abilities:
 Trick the Town into voting out your target.
@@ -317,7 +319,7 @@ Get your target voted out at any cost.
 
 ---
 
-Jester
+### Jester
 
 Abilities:
 Trick the Town into voting you out.
@@ -330,7 +332,7 @@ Be voted out at any cost.
 
 ---
 
-Trickster (WIP)
+### Trickster (WIP)
 
 Abilities:
 Manipulate & Deceive.
@@ -344,7 +346,7 @@ Be responsible for three voteouts.
 
 ## Neutral (Chaos)
 
-Pandora (TBA)
+### Pandora (TBA)
 
 Abilities:
 Receive the power of a random role each night.
@@ -357,7 +359,7 @@ Save one player from death and kill one player.
 
 ---
 
-Survivor
+### Survivor
 
 Abilities:
 Protect yourself at night.
@@ -370,7 +372,7 @@ Survive to the end of the game.
 
 ---
 
-Weatherman (WIP)
+### Weatherman (WIP)
 
 Abilities
 Control the weather.
